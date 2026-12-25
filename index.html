@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK Restaurant | Biryani and Meals</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#6b1a1a;--deep:#2a0f0f;--saffron:#f2a33a;--cream:#fff4e0;--ink:#2b1b14;--leaf:#2f6b3a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
+.hero{background:radial-gradient(circle at 80% 20%,#8a2a22 0%,var(--maroon) 40%,var(--deep) 100%);color:var(--cream);padding:90px 22px 70px;text-align:center}
+.hero h1{font-size:clamp(2.6rem,10vw,4.8rem);margin-bottom:14px}
+.hero p{max-width:520px;margin:0 auto 28px;color:#f3d9b5;font-size:1.05rem}
+.btn{display:inline-block;background:var(--saffron);color:var(--deep);padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:500}
+.btn.wa{background:#25d366;color:#fff}
+section{padding:54px 22px;max-width:900px;margin:auto}
+h2{font-size:2rem;color:var(--maroon);margin-bottom:8px}
+.sub{color:#7a6252;margin-bottom:24px}
+.group{margin-bottom:34px}
+.group h3{font-size:1.35rem;color:var(--deep);padding-bottom:8px;border-bottom:2px solid var(--saffron);margin-bottom:6px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed #d9c3a0}
+.item small{display:block;color:#7a6252}
+.item span{font-weight:500;color:var(--maroon);white-space:nowrap}
+.veg{color:var(--leaf)}
+.meals{background:var(--maroon);color:var(--cream);border-radius:20px;padding:30px 24px;text-align:center}
+.meals h2{color:var(--saffron)}
+.meals p{color:#f3d9b5;margin-bottom:18px}
+.visit{display:grid;gap:8px}
+footer{background:var(--deep);color:#d8bf9a;text-align:center;padding:24px;font-size:.9rem}
+a:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<h1>AK Restaurant</h1>
+<p>Dum biryani, sambar rice and full meals served on a banana leaf, cooked fresh every day.</p>
+<a class="btn" href="#menu">See the menu</a>
+</header>
+
+<section id="menu">
+<h2>Menu</h2>
+<p class="sub">Prices are for one plate.</p>
+
+<div class="group">
+<h3>Biryani</h3>
+<div class="item"><div>Vegetable Biryani<small class="veg">Vegetarian</small></div><span>₹140</span></div>
+<div class="item"><div>Chicken Biryani<small>Dum-cooked with bone-in chicken</small></div><span>₹190</span></div>
+<div class="item"><div>Mutton Biryani<small>Slow-cooked, with raita</small></div><span>₹260</span></div>
+<div class="item"><div>Beef Biryani<small>Served with onion salad</small></div><span>₹210</span></div>
+</div>
+
+<div class="group">
+<h3>Variety rice</h3>
+<div class="item"><div>Curd Rice<small class="veg">Vegetarian</small></div><span>₹70</span></div>
+<div class="item"><div>Sambar Rice<small class="veg">Vegetarian</small></div><span>₹80</span></div>
+<div class="item"><div>Tamarind Rice (Puliyodharai)<small class="veg">Vegetarian</small></div><span>₹80</span></div>
+<div class="item"><div>Lemon Rice<small class="veg">Vegetarian</small></div><span>₹70</span></div>
+</div>
+
+<div class="group">
+<h3>Full meals</h3>
+<div class="item"><div>Veg Full Meals<small>Rice, sambar, rasam, two curries, kootu, curd, papad and payasam</small></div><span>₹150</span></div>
+</div>
+</section>
+
+<section>
+<div class="meals">
+<h2>Lunch is our busiest hour</h2>
+<p>Full meals are ready from noon. Order ahead on WhatsApp and skip the wait.</p>
+<a class="btn wa" href="https://wa.me/919943223052">Order on WhatsApp</a>
+</div>
+</section>
+
+<section>
+<h2>Visit us</h2>
+<div class="visit">
+<p><strong>AK Restaurant, Pondicherry</strong></p>
+<p>Open every day, 11 AM to 10 PM</p>
+</div>
+</section>
+
+<footer>Website by Akesh</footer>
+</body>
+</html>
